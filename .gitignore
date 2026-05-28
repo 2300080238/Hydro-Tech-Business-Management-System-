@@ -1,0 +1,41 @@
+# Backend
+backend/node_modules
+backend/.env
+backend/.DS_Store
+backend/dist
+backend/build
+
+# Frontend
+frontend/node_modules
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build
+frontend/dist
+frontend/.DS_Store
+
+# Dependencies
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+.env.local
